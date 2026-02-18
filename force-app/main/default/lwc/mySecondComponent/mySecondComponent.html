@@ -1,0 +1,54 @@
+<template>
+    <div class="slds-grid slds-gutters">
+
+        <div class="slds-col">
+            <div class="slds-form-element">
+                <label class="slds-form-element__label" for="text-input-id-55">
+                    <abbr class="slds-required" title="required">*</abbr>Name
+                </label>
+                <div class="slds-form-element__control">
+                    <input 
+                        type="text" 
+                        id="text-input-id-55" 
+                        placeholder="Name" 
+                        required 
+                        class="slds-input" 
+                    />
+                </div>
+            </div>
+        </div>
+
+        <div class="slds-col">
+            <div class="slds-form-element">
+                <label class="slds-form-element__label" for="text-input-id-56">
+                    <abbr class="slds-required" title="required">*</abbr>Age
+                </label>
+                <div class="slds-form-element__control">
+                    <input 
+                        type="number" 
+                        id="text-input-id-56" 
+                        placeholder="Age" 
+                        required 
+                        class="slds-input" 
+                    />
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="slds-p-around_medium lgc-bg">
+        <lightning-input 
+            type="text" 
+            label="Enter some text">
+        </lightning-input>
+    </div>
+
+    <div class="slds-p-around_medium lgc-bg">
+            <lightning-input type="text" label="Enter some text" onchange={handleInputChange}></lightning-input>
+        </div>
+
+    <a class="slds-button slds-button_brand" href="javascript:void(0);">
+        Submit
+    </a>
+</template>
